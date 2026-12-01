@@ -1,6 +1,6 @@
 ```ini
 ; nixort@github:~$ profile --live
-; refreshed = 2026-11-30 UTC
+; refreshed = 2026-12-01 UTC
 
 [profile]
 role = "systems & security engineering"
@@ -13,7 +13,7 @@ platforms = "Linux · x86-64 · ARM64 · Docker"
 [public_activity]
 repositories = 12
 total_stars = 23
-contributions_last_year = 469
+contributions_last_year = 470
 source_commits_scanned = 220
 lines_added_git = "+125,043"
 lines_removed_git = "-7,012"
